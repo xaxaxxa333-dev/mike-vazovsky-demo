@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Глосс — центр по уходу за автомобилями, Екатеринбург</title>
+<meta name="description" content="Глосс (Gloss) — химчистка салона, полировка кузова, керамика, удаление вмятин без покраски. Шефская, 2Б/2. Рейтинг 5.0 на 2ГИС.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#07080c;--bg2:#0d0f16;--card:#11141d;--line:#1f2433;
+--txt:#eef1f7;--mut:#8f97ab;--c1:#7dd3fc;--c2:#a78bfa;--c3:#f0abfc;
+--r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;font-size:16px;padding-bottom:84px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.1}
+h2{font-size:clamp(30px,5.4vw,50px);margin-bottom:14px;font-weight:600}
+.grad{background:linear-gradient(100deg,var(--c1),var(--c2) 50%,var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);max-width:620px}
+section{padding:76px 0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--c1);margin-bottom:14px}
+header{position:sticky;top:0;z-index:50;background:rgba(7,8,12,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:"Playfair Display",serif;font-weight:800;font-size:24px;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.logo i{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--c1),var(--c3));box-shadow:0 0 18px var(--c2)}
+.menu{display:none;gap:30px;color:var(--mut);font-size:15px;font-weight:500}
+.menu a:hover{color:var(--txt)}
+.hcall{display:none;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:600;font-size:16px;transition:transform .15s,background .2s}
+.btn svg{width:20px;height:20px}
+.btn-main{background:linear-gradient(100deg,var(--c1),var(--c2));color:#0a0b10;box-shadow:0 12px 40px -12px rgba(167,139,250,.7)}
+.btn-main:hover{transform:translateY(-2px)}
+.btn-line{border:1px solid #ffffff2a;background:#ffffff08}
+.btn-line:hover{background:#ffffff14}
+.hero{position:relative;overflow:hidden;padding:70px 0 80px;min-height:88vh;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;width:900px;height:900px;right:-380px;top:-300px;border-radius:50%;
+background:conic-gradient(from 200deg,#7dd3fc33,#a78bfa44,#f0abfc33,#7dd3fc11,#7dd3fc33);filter:blur(60px);pointer-events:none}
+.hero:after{content:"";position:absolute;left:-10%;right:-10%;bottom:0;height:46%;
+background:linear-gradient(180deg,transparent,rgba(125,211,252,.06) 50%,transparent),
+repeating-linear-gradient(100deg,transparent 0 60px,rgba(255,255,255,.02) 60px 61px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;border:1px solid #ffffff22;background:#ffffff08;font-size:14px}
+.pill b{color:#ffd66b}
+.hero h1{font-size:clamp(44px,10vw,104px);font-weight:800;margin:22px 0 18px;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;font-weight:600}
+.hero .sub{font-size:clamp(17px,2.3vw,21px);color:#c9cfdc;max-width:600px;margin-bottom:32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chips span{font-size:13px;padding:7px 14px;border-radius:999px;background:#ffffff0a;border:1px solid var(--line);color:#c9cfdc}
+.svc{background:var(--bg2)}
+.s-grid{display:grid;gap:14px;margin-top:38px}
+.s{position:relative;overflow:hidden;padding:26px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);transition:border-color .25s,transform .25s}
+.s:hover{border-color:#a78bfa66;transform:translateY(-3px)}
+.s:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.06),transparent);transform:skewX(-20deg);transition:left .6s}
+.s:hover:after{left:130%}
+.s .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#7dd3fc22,#a78bfa22);color:var(--c1);margin-bottom:16px}
+.s .ic svg{width:24px;height:24px}
+.s h3{font-family:Inter,sans-serif;font-size:18px;font-weight:700;margin-bottom:6px}
+.s p{color:var(--mut);font-size:14.5px;margin-bottom:16px}
+.s .pr{font-family:"Playfair Display",serif;font-size:22px;font-weight:600}
+.s .pr.q{font-family:Inter,sans-serif;font-size:15px;color:var(--mut);font-weight:500}
+.note{color:var(--mut);font-size:13.5px;margin-top:20px}
+.w-grid{display:grid;gap:14px;margin-top:38px}
+.w{padding:28px;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(160deg,#141826,#0c0e15)}
+.w .num{font-family:"Playfair Display",serif;font-size:44px;font-weight:800;line-height:1}
+.w h3{font-family:Inter,sans-serif;font-size:17px;font-weight:700;margin:12px 0 6px}
+.w p{color:var(--mut);font-size:14.5px}
+.steps{background:var(--bg2)}
+.st-grid{display:grid;gap:14px;margin-top:38px}
+.st{display:flex;gap:18px;padding:24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.st .n{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;border:1px solid #a78bfa88;color:var(--c2)}
+.st h3{font-family:Inter,sans-serif;font-size:17px;font-weight:700;margin-bottom:4px}
+.st p{color:var(--mut);font-size:14.5px}
+.rate{display:grid;gap:30px;padding:36px 24px;border-radius:28px;border:1px solid var(--line);
+background:radial-gradient(600px 300px at 100% 0%,rgba(167,139,250,.18),transparent 70%),radial-gradient(500px 300px at 0% 100%,rgba(125,211,252,.12),transparent 70%),var(--card)}
+.rate .big{font-family:"Playfair Display",serif;font-size:clamp(80px,16vw,140px);font-weight:800;line-height:.9}
+.rate .stars{color:#ffd66b;font-size:26px;letter-spacing:5px;margin:10px 0 6px}
+.rate .cnt{color:var(--mut)}
+.revs{display:grid;gap:14px}
+.rev{padding:20px;border-radius:16px;background:#ffffff06;border:1px solid var(--line)}
+.rev p{font-size:15px;color:#d8dce6}
+.rev .a{margin-top:10px;font-size:13px;color:var(--mut);font-weight:600}
+.c-grid{display:grid;gap:14px;margin-top:38px}
+.c-card{padding:26px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.c-row{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.c-row:last-child{border:0}
+.c-row svg{width:22px;height:22px;color:var(--c1);flex:none;margin-top:2px}
+.c-row .l{font-size:12.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.c-row .v{font-weight:600}
+.c-row .v small{display:block;font-weight:400;color:var(--mut)}
+.mapbox{display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:30px;border-radius:var(--r);
+background:linear-gradient(135deg,#7dd3fc,#a78bfa 55%,#f0abfc);color:#0a0b10}
+.mapbox h3{font-size:30px}
+.mapbox .btn{background:#0a0b10;color:#fff}
+.mapbox .btn-alt{background:transparent;border:1px solid #0a0b1055;color:#0a0b10}
+.mapbox .bt{display:flex;flex-wrap:wrap;gap:10px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer small{font-size:12px;opacity:.7}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(7,8,12,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mbar .btn{flex:1;padding:14px 10px;font-size:15px}
+@media(min-width:760px){
+.s-grid{grid-template-columns:repeat(2,1fr)}
+.w-grid{grid-template-columns:repeat(2,1fr)}
+.st-grid{grid-template-columns:repeat(3,1fr)}
+.st{flex-direction:column}
+.c-grid{grid-template-columns:1.3fr 1fr}
+}
+@media(min-width:1024px){
+body{padding-bottom:0}
+.mbar{display:none}
+.menu,.hcall{display:flex}
+section{padding:110px 0}
+.s-grid{grid-template-columns:repeat(3,1fr)}
+.w-grid{grid-template-columns:repeat(4,1fr)}
+.rate{grid-template-columns:.75fr 1.25fr;padding:52px;align-items:center}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a href="#top" class="logo"><i></i>GLOSS</a>
+<nav class="menu">
+<a href="#services">Услуги</a>
+<a href="#why">Почему мы</a>
+<a href="#steps">Запись</a>
+<a href="#reviews">Отзывы</a>
+<a href="#contacts">Контакты</a>
+</nav>
+<a class="hcall" href="tel:+79221242090">+7 922 124-20-90</a>
+</div>
+</header>
+<section class="hero" id="top">
+<div class="wrap">
+<div class="pill"><b>★ 5.0</b> на 2ГИС · 41 оценка</div>
+<h1>Глосс.<br>Вернём <em class="grad">блеск</em><br>вашему авто</h1>
+<p class="sub">Центр по уходу за автомобилями на Эльмаше: химчистка салона, полировка кузова, керамика и удаление вмятин без покраски — всё в одном месте.</p>
+<div class="cta">
+<a class="btn btn-main" href="tel:+79221242090">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+Позвонить
+</a>
+<a class="btn btn-line" href="https://wa.me/79221242090" target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+Написать в WhatsApp
+</a>
+</div>
+<div class="chips">
+<span>Химчистка салона</span><span>Полировка кузова</span><span>Керамика</span><span>Удаление вмятин PDR</span><span>Предпродажная подготовка</span>
+</div>
+</div>
+</section>
+<section class="svc" id="services">
+<div class="wrap">
+<div class="eyebrow">Услуги и цены</div>
+<h2>Уход, который <span class="grad">видно</span></h2>
+<p class="lead">Цены из прайса центра на 2ГИС. Итоговая стоимость зависит от класса и состояния автомобиля — уточняйте по телефону.</p>
+<div class="s-grid">
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 20v-6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v6"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/><path d="M3 20h18"/></svg></div>
+<h3>Химчистка салона</h3><p>Сиденья, потолок, пластик, ковролин — салон как с завода.</p><div class="pr">от 8 000 ₽</div>
+</div>
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="3"/></svg></div>
+<h3>Полировка кузова</h3><p>Возвращаем глубину цвета и убираем мелкие следы эксплуатации.</p><div class="pr">12 000 – 16 000 ₽</div>
+</div>
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+<h3>Керамика</h3><p>Защитное покрытие кузова от внешних воздействий и для стойкого блеска.</p><div class="pr">20 000 – 35 000 ₽</div>
+</div>
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17c3-6 6-6 9 0s6 6 9 0"/><path d="M3 9h18"/></svg></div>
+<h3>Удаление вмятин без покраски</h3><p>Технология PDR — без шпаклёвки и перекраски детали.</p><div class="pr">3 000 – 10 000 ₽</div>
+</div>
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></div>
+<h3>Предпродажный комплекс</h3><p>Лёгкая полировка кузова, химчистка салона и мойка двигателя.</p><div class="pr">16 000 ₽</div>
+</div>
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 3l2 2-9 9-3 1 1-3z"/><path d="M4 20h16"/></svg></div>
+<h3>Покраска</h3><p>Подкраска сколов, царапин и отдельных элементов.</p><div class="pr">3 000 – 10 000 ₽</div>
+</div>
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M14 4h6v6"/><path d="M4 14v6h6"/></svg></div>
+<h3>Ремонт текстиля</h3><p>Восстановление обивки сидений и элементов салона.</p><div class="pr">1 500 – 4 000 ₽</div>
+</div>
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M3 12h18"/></svg></div>
+<h3>Защитная плёнка</h3><p>Плёнка на фары, под ручки дверей и другие зоны.</p><div class="pr q">цена — уточняйте</div>
+</div>
+<div class="s">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></div>
+<h3>Полировка фар, перетяжка руля</h3><p>Дополнительные работы по салону и оптике.</p><div class="pr q">цена — уточняйте</div>
+</div>
+</div>
+</div>
+</section>
+<section id="why">
+<div class="wrap">
+<div class="eyebrow">Почему Глосс</div>
+<h2>Доверие, которое <span class="grad">заслужено</span></h2>
+<div class="w-grid">
+<div class="w"><div class="num grad">5.0</div><h3>Максимальный рейтинг</h3><p>41 оценка и 38 отзывов на 2ГИС. Клиенты отмечают качество работы и приятные цены.</p></div>
+<div class="w"><div class="num grad">∞</div><h3>Всё в одном месте</h3><p>Химчистка, полировка, керамика, плёнка, покраска и ремонт текстиля — не нужно ездить по разным сервисам.</p></div>
+<div class="w"><div class="num grad">↺</div><h3>Возвращаются снова</h3><p>В отзывах клиенты пишут, что приезжают не первый раз и отдают уже вторую машину.</p></div>
+<div class="w"><div class="num grad">100&nbsp;м</div><h3>Удобный заезд</h3><p>Шефская, 2Б/2, ворота №1 — около 100 м от остановки «Ремзавод».</p></div>
+</div>
+</div>
+</section>
+<section class="steps" id="steps">
+<div class="wrap">
+<div class="eyebrow">Как записаться</div>
+<h2>Три простых шага</h2>
+<div class="st-grid">
+<div class="st"><div class="n">1</div><div><h3>Свяжитесь с нами</h3><p>Позвоните или напишите в WhatsApp — расскажите про автомобиль и задачу.</p></div></div>
+<div class="st"><div class="n">2</div><div><h3>Привезите авто</h3><p>Шефская, 2Б/2, ворота №1. Согласуем объём работ и стоимость на месте.</p></div></div>
+<div class="st"><div class="n">3</div><div><h3>Заберите преображённым</h3><p>Чистый салон, блестящий кузов и защита на будущее.</p></div></div>
+</div>
+</div>
+</section>
+<section id="reviews">
+<div class="wrap">
+<div class="rate">
+<div>
+<div class="eyebrow">Рейтинг</div>
+<div class="big grad">5.0</div>
+<div class="stars">★★★★★</div>
+<div class="cnt">на 2ГИС · 41 оценка, 38 отзывов</div>
+</div>
+<div class="revs">
+<div class="rev"><p>«Обращались к Денису не первый раз, работа сделана на совесть, всем советую! Других детейлинг студий не ищу больше, только Gloss.»</p><div class="a">Ольга В. · 2ГИС</div></div>
+<div class="rev"><p>«Салон убитый в хлам. Прокурен до нельзя… Денис эту беду победил. Я был приятно удивлен результатом.»</p><div class="a">Антон Черкасов · 2ГИС</div></div>
+<div class="rev"><p>«Отдавал машину на химчистку и полировку, сделали все отлично, плюс ко всему озонирование салона в подарок. Рекомендую!»</p><div class="a">Мишаня Усатый · 2ГИС</div></div>
+</div>
+</div>
+</div>
+</section>
+<section class="svc" id="contacts">
+<div class="wrap">
+<div class="eyebrow">Контакты</div>
+<h2>Приезжайте за <span class="grad">блеском</span></h2>
+<div class="c-grid">
+<div class="c-card">
+<div class="c-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><div class="l">Адрес</div><div class="v">Екатеринбург, Шефская ул., 2Б/2, ворота №1<small>Эльмаш, Орджоникидзевский район</small></div></div></div>
+<div class="c-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><div class="l">Телефон</div><div class="v"><a href="tel:+79221242090">+7 922 124-20-90</a></div></div></div>
+<div class="c-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><div class="l">Часы работы</div><div class="v">Пн–Сб 9:00–20:00<small>Вс 10:00–19:00</small></div></div></div>
+<div class="c-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M7 9h2l2 6 2-6h2"/></svg><div><div class="l">ВКонтакте</div><div class="v"><a href="https://vk.com/glossdtl" target="_blank" rel="noopener">vk.com/glossdtl</a></div></div></div>
+</div>
+<div class="mapbox">
+<div><h3>Как добраться</h3><p style="margin-top:8px">Маршрут, фото и все отзывы — в карточке на 2ГИС.</p></div>
+<div class="bt">
+<a class="btn" href="https://2gis.ru/ekaterinburg/firm/70000001045115719" target="_blank" rel="noopener">Открыть в 2ГИС →</a>
+<a class="btn btn-alt" href="https://wa.me/79221242090" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<div>© Глосс (Gloss) — центр по уходу за автомобилями, Екатеринбург</div>
+<small>Демо-версия сайта · сделано студией Mike Vazovsky</small>
+</div>
+</footer>
+<div class="mbar">
+<a class="btn btn-main" href="tel:+79221242090">Позвонить</a>
+<a class="btn btn-line" href="https://wa.me/79221242090" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</body>
+</html>
