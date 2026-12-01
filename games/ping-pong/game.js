@@ -12,7 +12,7 @@ function point(me){
  else{as++;E.shake(.25);E.beep(200,.25,"sawtooth",.12,.6);mood=-1;
   if(as>=5){E.over();return;}serve(1);}}
 E.game({id:"ping-pong",w:W,h:H,coinDiv:2,
- title:{ru:"Пинг-понг",en:"Ping Pong"},
+ title:{ru:"Пинг-понг: Молния",en:"Lightning Ping Pong"},
  desc:{ru:"Води пальцем, чтобы двигать ракетку. Обыграй милого соперника до 5 очков — следующий будет быстрее!",en:"Drag to move your paddle. Beat the cute rival to 5 points — the next one will be faster!"},
  buttons:[{label:{ru:"Большая ракетка",en:"Big paddle"},ad:true,use:function(){big=15;}}],
  reset:function(){p={x:W/2,w:84};a={x:W/2,w:80};ps=0;as=0;lvl=0;big=0;kd=0;t=0;mood=0;serve(1);},

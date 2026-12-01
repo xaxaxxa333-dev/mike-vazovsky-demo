@@ -21,7 +21,7 @@ function endShot(hit){mode="done";lastHit=hit;endT=hit?.9:.7;
  if(!hit){misses++;E.beep(170,.3,"sawtooth",.12,.6);E.shake(.15);hitTxt=tr2("Мимо!","Miss!");hitT=1;if(misses>=3)E.over();}}
 function ringOf(dy){var r=Math.abs(dy)/TR;return r<.2?10:r<.4?8:r<.6?6:r<.8?4:2;}
 E.game({id:"archery",w:W,h:H,coinDiv:10,
- title:{ru:"Лучник",en:"Archery"},
+ title:{ru:"Стрела в яблочко",en:"Bullseye Arrow"},
  desc:{ru:"Потяни назад и отпусти, чтобы выстрелить. Учитывай ветер и силу притяжения! Чем ближе к центру — тем больше очков. Три промаха — конец игры.",en:"Drag back and release to shoot. Mind the wind and gravity! The closer to the center, the more points. Three misses and the game is over."},
  buttons:[{label:{ru:"Прицел",en:"Long aim"},ad:true,use:function(){aim=3;}}],
  reset:function(){lastHit=false;misses=0;aim=0;level=0;kb=false;kbA=.6;kbP=.8;skip=false;t=0;hitT=0;hitTxt="";

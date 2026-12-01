@@ -23,7 +23,7 @@ function buy(i){var p=price(i);
 function tap(x,y){var n=perTap();earn(n);bob=1;fl.push({x:x+E.rnd(-20,20),y:y-10,t:1,s:"+"+fmt(n)});
  if(fl.length>20)fl.shift();E.burst(x,y,"#ffd54a",5,.6);E.beep(700+Math.random()*200,.06,"triangle",.12,1.3);}
 E.game({id:"kiosk-clicker",w:W,h:H,coinDiv:100,scoreLabel:{ru:"Рубли",en:"Rubles"},
- title:{ru:"Кликер: Ночной ларёк",en:"Night Kiosk Clicker"},
+ title:{ru:"Кликер: Ночной ларёк",en:"Clicker: Night Kiosk"},
  desc:{ru:"Тапай по ларьку и зарабатывай рубли. Покупай улучшения — они приносят доход сами. Каждый час пик длится 3 минуты, а прогресс сохраняется!",en:"Tap the kiosk to earn rubles. Buy upgrades that earn money on their own. Each rush hour lasts 3 minutes, and your progress is saved!"},
  overText:{ru:"Час пик окончен!",en:"Rush hour is over!"},
  buttons:[{label:{ru:"×2 доход 60 с",en:"×2 income 60 s"},ad:true,use:function(){boost=60;}}],

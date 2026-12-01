@@ -78,7 +78,7 @@ function hit(x,y){
 }
 function init(){lvl=E.data.lvl||1;t=0;kb=false;kbFlag=false;bub=[];for(var i=0;i<16;i++)bub.push({x:Math.random()*W,y:Math.random()*H,r:4+Math.random()*10,s:10+Math.random()*25});startLevel();}
 E.game({id:"water-sort",w:W,h:H,coinDiv:1,
- title:{ru:"Сортировка воды",en:"Water Sort"},
+ title:{ru:"Радужные колбы",en:"Rainbow Flasks"},
  desc:{ru:"Нажми на пробирку, потом на другую — вода перельётся, если сверху тот же цвет или пробирка пуста. Собери в каждой пробирке один цвет!",en:"Tap a tube, then another to pour — water flows onto the same color or into an empty tube. Make every tube hold a single color!"},
  scoreLabel:{ru:"Уровни",en:"Levels"},
  overText:{ru:"Ходов больше нет",en:"No moves left"},

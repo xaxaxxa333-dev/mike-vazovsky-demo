@@ -21,7 +21,7 @@ function flower(x,y,n){var col=NC[n];for(var k=0;k<n;k++){var a=k/n*6.2832-1.57;
 function bee(x,y){E.ball(x,y,14,"#ffd166","#f4a261");E.cx.fillStyle="#3d2b1f";E.cx.fillRect(x-3,y-13,4,26);E.cx.fillRect(x+6,y-11,3,22);
  E.circle(x-8,y-14,6,"rgba(255,255,255,.8)");E.circle(x+8,y-14,6,"rgba(255,255,255,.8)");E.face(x-3,y+2,10,"sad");}
 E.game({id:"minesweeper",w:W,h:H,coinDiv:10,
- title:{ru:"Сапёр: цветочки",en:"Flower Sweeper"},
+ title:{ru:"Сапёр в цветнике",en:"Flower Bed Sweeper"},
  desc:{ru:"Открывай клетки и выращивай цветы — число лепестков подскажет, сколько рядом спрятано пчёл. Ставь флажки долгим нажатием или в режиме флажка. Не разбуди пчелу!",en:"Open tiles to grow flowers — the petal count tells how many bees hide nearby. Place flags with a long press or flag mode. Don't wake a bee!"},
  buttons:[{label:{ru:"Подсказка",en:"Hint"},ad:true,use:function(){
   if(next>0)return;var c=[];for(var i=0;i<N;i++)if(!op[i]&&!mine[i])c.push(i);if(!c.length)return;

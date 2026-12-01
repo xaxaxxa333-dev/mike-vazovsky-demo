@@ -4,7 +4,7 @@ var C=["#ffd6e0","#ffc8a2","#ffe08a","#c8f08f","#9ee6cf","#9fd3ff","#b9a8ff","#f
 function px(c){return BX+GP+c*(CS+GP);}
 function py(r){return BY+GP+r*(CS+GP);}
 E.game({id:"cats-2048",w:W,h:H,coinDiv:50,
- title:{ru:"2048: Котики",en:"2048: Kitties"},
+ title:{ru:"2048: Котомания",en:"2048: Catmania"},
  desc:{ru:"Смахивай котиков в любую сторону. Два одинаковых котика сливаются в одного побольше! Собери котика 2048. Игра закончится, когда ходов не останется.",en:"Swipe the kitties in any direction. Two equal kitties merge into a bigger one! Reach the 2048 kitty. The game ends when no moves are left."},
  buttons:[{label:{ru:"Убрать двойки",en:"Remove 2s"},ad:true,use:function(){ot=0;removeIf(function(t){return t.v===2;});}}],
  init:function(){E.G.reset();},
@@ -20,7 +20,7 @@ E.game({id:"cats-2048",w:W,h:H,coinDiv:50,
  draw:function(cx){
   var bg=cx.createLinearGradient(0,0,0,H);bg.addColorStop(0,"#ffe3ec");bg.addColorStop(1,"#d9e7ff");cx.fillStyle=bg;cx.fillRect(0,0,W,H);
   for(var k=0;k<14;k++){var x=(k*73)%W,y=(k*131+performance.now()/60)%H;paw(cx,x,y);}
-  E.text(E.lang==="ru"?"2048: Котики":"2048: Kitties",W/2,120,34,"#d6578a",null,900);
+  E.text(E.lang==="ru"?"2048: Котомания":"2048: Catmania",W/2,120,34,"#d6578a",null,900);
   cx.fillStyle="#c9a9d6";E.rr(BX,BY,368,368,18);cx.fill();
   for(var r=0;r<N;r++)for(var c=0;c<N;c++){cx.fillStyle="rgba(255,255,255,.35)";E.rr(px(c),py(r),CS,CS,14);cx.fill();}
   for(k=0;k<ghosts.length;k++)cat(cx,ghosts[k]);

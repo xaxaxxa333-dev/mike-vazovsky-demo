@@ -48,7 +48,7 @@ function path(){
  var r=[];if(prev[goal]===undefined)return r;for(var x=goal;x!==-1;x=prev[x])r.push(x);return r.reverse();
 }
 E.game({id:"maze-run",w:W,h:H,coinDiv:10,
- title:{ru:"Лабиринт",en:"Maze Run"},
+ title:{ru:"Лабиринтус",en:"Mazetopia"},
  desc:{ru:"Смахивай, жми стрелки или тапай рядом с героем, чтобы бежать по коридорам. Собирай монетки и найди выход, пока не кончилось время! Каждый уровень — лабиринт больше.",en:"Swipe, press arrows or tap next to the hero to run through the corridors. Grab coins and find the exit before time runs out! Every level the maze grows."},
  buttons:[{label:{ru:"Показать путь",en:"Show path"},ad:true,use:function(){pathT=4;}}],
  init:function(){E.G.reset();},

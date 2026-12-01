@@ -2,7 +2,7 @@
 var W=400,H=700,b,pipes,t,spd,gap,started;
 var C=["#ff8fab","#ffd166","#8ecae6","#b5e48c","#cdb4db"];
 E.game({id:"flappy-donut",w:W,h:H,coinDiv:1,
- title:{ru:"Летучий пончик",en:"Flappy Donut"},
+ title:{ru:"Летучий пончик",en:"Flying Donut"},
  desc:{ru:"Тапай, чтобы пончик взлетал. Пролетай между трубами и не задень их!",en:"Tap to flap. Fly between the pipes and don't hit them!"},
  buttons:[{label:{ru:"Щит",en:"Shield"},ad:true,use:function(){b.shield=6;}}],
  reset:function(){b={x:120,y:H/2,vy:0,r:20,rot:0,shield:0};pipes=[];t=0;spd=170;gap=200;started=false;},

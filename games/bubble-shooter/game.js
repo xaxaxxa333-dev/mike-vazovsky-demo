@@ -99,7 +99,7 @@ function calcGuide(){
  guide=pts;
 }
 E.game({id:"bubble-shooter",w:W,h:H,coinDiv:50,
- title:{ru:"Пузырики",en:"Bubble Pop"},
+ title:{ru:"Пузырьковый залп",en:"Bubble Volley"},
  desc:{ru:"Тяни пальцем или мышкой, чтобы прицелиться, и отпусти — пузырь полетит. Собирай 3 и больше одного цвета, чтобы лопнуть их. Пузыри опускаются — не дай им дойти до черты! Тап по запасному пузырю меняет его местами.",en:"Drag to aim and release to shoot. Match 3 or more of one color to pop them. Bubbles keep coming down — don't let them reach the line! Tap the spare bubble to swap it."},
  buttons:[{label:{ru:"Бомба",en:"Bomb"},ad:true,use:function(){bomb=true;E.beep(200,.3,"square",.12,2);}}],
  init:function(){E.G.reset();},

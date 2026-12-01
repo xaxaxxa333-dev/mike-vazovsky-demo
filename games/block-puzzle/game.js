@@ -74,7 +74,7 @@ function kbGhost(){
  ghost={x:kb.x,y:kb.y,L:fits(p,kb.x,kb.y)?lines(p,kb.x,kb.y):{r:[],c:[]},bad:!fits(p,kb.x,kb.y),kb:true};
 }
 E.game({id:"block-puzzle",w:W,h:H,coinDiv:40,
- title:{ru:"Блоки 10×10",en:"Block Puzzle"},
+ title:{ru:"Блокомания 10×10",en:"Blockmania 10x10"},
  desc:{ru:"Перетаскивай фигуры на поле 10×10. Заполни целый ряд или столбец — и он исчезнет! Чем больше линий сразу, тем больше очков. Игра окончена, когда ни одна фигура не помещается.",en:"Drag the pieces onto the 10×10 board. Fill a whole row or column to clear it! More lines at once give more points. The game ends when no piece fits."},
  buttons:[{label:{ru:"Обновить фигуры",en:"New pieces"},ad:true,use:function(){drag=null;ghost=null;kb=null;deal();overT=anyFits()?0:.8;E.beep(600,.2,"sine",.15,2);}}],
  init:function(){E.G.reset();},

@@ -2,7 +2,7 @@
 var W=400,H=700,p,pl,cam,top,maxH,rocket,keyDir,t;
 var PC=["#7bd389","#4cc9f0","#ffb3c6"];
 E.game({id:"jump-up",w:W,h:H,coinDiv:50,scoreLabel:{ru:"Высота",en:"Height"},
- title:{ru:"Прыг-скок",en:"Jump Up"},
+ title:{ru:"Прыг-скок до облаков",en:"Cloud Hopper"},
  desc:{ru:"Прыгай всё выше по платформам! Держи палец слева или справа от героя (или жми стрелки). Не падай вниз!",en:"Bounce higher and higher! Hold your finger left or right of the hero (or use arrow keys). Don't fall!"},
  buttons:[{label:{ru:"Ракета",en:"Rocket"},ad:true,use:function(){rocket=3;}}],
  reset:function(){p={x:W/2,y:H-120,vx:0,vy:-700,r:18,f:1};pl=[{x:0,y:H-90,w:W,t:0,vx:0}];cam=0;top=H-90;maxH=0;rocket=0;keyDir=0;t=0;gen();},

@@ -74,7 +74,7 @@ function hint(){
 }
 function init(){lvl=E.data.lvl||1;t=0;lastDrag=0;stars=[];for(var i=0;i<18;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:3+Math.random()*6,s:.5+Math.random()});newBoard();}
 E.game({id:"slide-puzzle",w:W,h:H,coinDiv:50,
- title:{ru:"Пятнашки",en:"15 Puzzle"},
+ title:{ru:"Пятнашки: Мастер ходов",en:"Slide Master 15"},
  desc:{ru:"Двигай плитки в пустую клетку — нажатием или свайпом. Расставь числа по порядку: 1, 2, 3… Чем меньше ходов и времени, тем больше очков!",en:"Slide tiles into the empty cell by tapping or swiping. Put the numbers in order: 1, 2, 3… Fewer moves and less time give more points!"},
  buttons:[
   {label:{ru:"Перемешать",en:"New board"},use:function(){if(winT<=0){newBoard();E.beep(500,.15,"sine",.12,1.5);}}},

@@ -19,7 +19,7 @@ function knife(x,y,ang){
  cx.restore();
 }
 E.game({id:"knife-hit",w:W,h:H,coinDiv:5,
- title:{ru:"Ножи в бревно",en:"Knife Hit"},
+ title:{ru:"Точный бросок: ножи",en:"Knife Precision"},
  desc:{ru:"Тапай, чтобы бросить нож в крутящееся бревно. Не попади в другой нож! Сбивай яблоки ради монет.",en:"Tap to throw a knife into the spinning log. Don't hit another knife! Hit apples for coins."},
  buttons:[{label:{ru:"Медленнее",en:"Slower"},ad:true,use:function(){slow=true;}}],
  reset:function(){lvl=1;fall=null;setup();},

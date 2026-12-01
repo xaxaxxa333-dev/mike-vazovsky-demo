@@ -3,7 +3,7 @@ var W=400,H=700,PY=560,TOP=60,R=8,pad,balls,br,lvl,keys,t,stk;
 var C=["#ff6b81","#ff9f43","#feca57","#7bed9f","#48dbfb","#a29bfe","#f78fb3","#55efc4","#fd79a8","#74b9ff"];
 function sp(){return Math.min(620,360+lvl*25+t*1.5);}
 E.game({id:"bricks",w:W,h:H,coinDiv:10,
- title:{ru:"Кирпичики",en:"Bricks"},
+ title:{ru:"Кирпичный штурм",en:"Brick Storm"},
  desc:{ru:"Води пальцем, чтобы двигать платформу, и отбивай мячик. Разбей все кирпичики — и начнётся новый уровень, ещё сложнее. Не урони мяч!",en:"Drag to move the paddle and bounce the ball. Smash all the bricks to reach a new, harder level. Don't drop the ball!"},
  buttons:[{label:{ru:"Мульти-мяч",en:"Multi-ball"},ad:true,use:multi}],
  init:function(){E.G.reset();},

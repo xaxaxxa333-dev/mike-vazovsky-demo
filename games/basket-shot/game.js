@@ -16,7 +16,7 @@ function endShot(){mode="done";endT=.6;
  if(!scored){misses++;streak=0;E.beep(180,.3,"sawtooth",.12,.6);E.shake(.2);
   if(misses>=3){E.over();}}}
 E.game({id:"basket-shot",w:W,h:H,coinDiv:3,
- title:{ru:"Бросок в кольцо",en:"Basket Shot"},
+ title:{ru:"Трёхочковый",en:"Three-Pointer"},
  desc:{ru:"Потяни назад от мяча и отпусти, чтобы бросить. Чистое попадание даёт бонус. Три промаха — и игра окончена!",en:"Drag back from the ball and release to throw. A clean swish gives a bonus. Three misses and the game is over!"},
  buttons:[{label:{ru:"Подсказка",en:"Hint"},ad:true,use:function(){hint=3;}}],
  reset:function(){misses=0;hint=0;streak=0;kb=false;kbA=0;kbP=.8;skip=false;t=0;rest();newHoop();},

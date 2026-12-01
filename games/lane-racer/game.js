@@ -3,7 +3,7 @@ var acc=0,W=400,H=700,RL=40,LW=80,NL=4,PY=H-190,CW=48,CH=84,p,cars,coins,deco,t,
 var COLS=[["#ff6b6b","#c92a2a"],["#4dabf7","#1864ab"],["#ffd43b","#e67700"],["#b197fc","#6741d9"],["#63e6be","#0ca678"],["#ffa94d","#d9480f"]];
 function lx(l){return RL+LW*l+LW/2;}
 E.game({id:"lane-racer",w:W,h:H,coinDiv:20,
- title:{ru:"Гонка по полосам",en:"Lane Racer"},
+ title:{ru:"Полосатая гонка",en:"Lane Dash"},
  desc:{ru:"Тапай слева или справа (или смахивай, или жми стрелки), чтобы перестраиваться. Объезжай машины и собирай монетки. Скорость растёт — не врежься!",en:"Tap left or right (or swipe, or use arrow keys) to change lanes. Dodge the traffic and grab coins. The speed keeps rising — don't crash!"},
  buttons:[{label:{ru:"Щит",en:"Shield"},ad:true,use:function(){shield=5;}}],
  init:function(){E.G.reset();},

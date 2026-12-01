@@ -7,7 +7,7 @@ var MEL=("E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4 D4 D4 E4 E4 F4 G4 G4 F4 E4 D4 C
 var TC=["#ff6b9d","#ffa94d","#4dabf7","#69db7c","#b197fc","#ffd43b"];
 function top(i){return Y0-i*RH+scroll;}
 E.game({id:"piano-tiles",w:W,h:H,coinDiv:10,
- title:{ru:"Чёрные клавиши",en:"Piano Tiles"},
+ title:{ru:"Клавишный спринт",en:"Key Sprint"},
  desc:{ru:"Нажимай чёрные клавиши по порядку снизу вверх — и зазвучит мелодия! Не пропускай клавиши и не нажимай на белые. Темп всё быстрее! На клавиатуре: D F J K или 1–4.",en:"Tap the black tiles in order from the bottom up and a melody will play! Don't miss a tile and don't tap the white ones. The tempo keeps rising! Keyboard: D F J K or 1–4."},
  scoreLabel:{ru:"Клавиши",en:"Tiles"},
  buttons:[{label:{ru:"Медленнее",en:"Slow down"},ad:true,use:function(){slow=6;}}],

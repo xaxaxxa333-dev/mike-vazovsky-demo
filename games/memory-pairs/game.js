@@ -22,7 +22,7 @@ function animal(x,y,r,id){
 }
 var cx;
 E.game({id:"memory-pairs",w:W,h:H,coinDiv:10,
- title:{ru:"Найди пару",en:"Find the Pair"},
+ title:{ru:"Карточки-близнецы",en:"Twin Cards"},
  desc:{ru:"Переворачивай карточки и находи одинаковых зверят. Успей до конца таймера — с каждым уровнем карточек больше!",en:"Flip the cards and match identical animals. Beat the timer — every level has more cards!"},
  buttons:[{label:{ru:"Подсказка",en:"Hint"},ad:true,use:function(){peek=2;}}],
  reset:function(){lvl=1;t=0;setup();},

@@ -2,7 +2,7 @@
 var W=400,H=700,bk,items,t,lives,spawn,mag,keyDir,inv;
 var FR=[["#ff4d6d","#c9184a"],["#ffb703","#fb8500"],["#8ac926","#4f772d"],["#c77dff","#7b2cbf"],["#ffd60a","#e0a800"]];
 E.game({id:"fruit-catch",w:W,h:H,coinDiv:5,
- title:{ru:"Лови фрукты",en:"Fruit Catch"},
+ title:{ru:"Ловкая корзинка",en:"Nimble Basket"},
  desc:{ru:"Двигай корзинку пальцем или стрелками. Лови фрукты и уворачивайся от бомб — у тебя три жизни!",en:"Drag the basket or use arrow keys. Catch fruit and avoid bombs — you have three lives!"},
  buttons:[{label:{ru:"Магнит",en:"Magnet"},ad:true,use:function(){mag=8;}}],
  reset:function(){bk={x:W/2,w:96,tx:W/2};items=[];t=0;lives=3;spawn=0;mag=0;keyDir=0;inv=0;},

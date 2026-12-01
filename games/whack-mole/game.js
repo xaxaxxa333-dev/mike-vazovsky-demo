@@ -1,7 +1,7 @@
 (function(){
 var W=400,H=700,holes,t,lives,spawn,frz,hits,flash;
 E.game({id:"whack-mole",w:W,h:H,coinDiv:5,
- title:{ru:"Бей крота",en:"Whack-a-Mole"},
+ title:{ru:"Кроты-шалуны",en:"Sneaky Moles"},
  desc:{ru:"Тапай по кротам, пока они не спрятались! Зайчиков не трогай. Пропустишь крота — потеряешь жизнь.",en:"Tap the moles before they hide! Don't touch the bunnies. Miss a mole and you lose a life."},
  buttons:[{label:{ru:"Заморозка",en:"Freeze"},ad:true,use:function(){frz=8;}}],
  reset:function(){holes=[];for(var i=0;i<9;i++)holes.push({x:80+(i%3)*120,y:250+Math.floor(i/3)*140,k:0,a:0,up:0,hit:0});t=0;lives=3;spawn=1;frz=0;hits=0;flash=0;},

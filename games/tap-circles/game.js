@@ -13,7 +13,7 @@ function spawn(){
 }
 function lose(x,y){lives--;combo=0;flash=.3;E.shake(.25);E.beep(140,.25,"sawtooth",.15,.6);E.burst(x,y,"#555",14);if(lives<=0){lives=0;E.over();}}
 E.game({id:"tap-circles",w:W,h:H,coinDiv:10,
- title:{ru:"Тапай кружки",en:"Tap the Dots"},
+ title:{ru:"Кружкопад",en:"Circle Rush"},
  desc:{ru:"Тапай по цветным кружкам, пока они не исчезли. Не трогай тёмные кружки с крестиком! Серия попаданий увеличивает множитель.",en:"Tap the colorful dots before they vanish. Don't touch dark dots with an X! Hit streaks raise your multiplier."},
  buttons:[{label:{ru:"+1 жизнь",en:"+1 life"},ad:true,use:function(){lives=Math.min(5,lives+1);}}],
  reset:function(){dots=[];pops=[];lives=3;combo=0;spawnT=.5;t=0;flash=0;},

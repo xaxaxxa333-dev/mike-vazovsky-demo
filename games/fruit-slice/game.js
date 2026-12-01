@@ -44,7 +44,7 @@ function moveTo(x,y){
  }
 }
 E.game({id:"fruit-slice",w:W,h:H,coinDiv:10,
- title:{ru:"Фруктовый ниндзя",en:"Fruit Slice"},
+ title:{ru:"Фрукторез",en:"Fruit Slicer Rush"},
  desc:{ru:"Проводи пальцем по фруктам, чтобы разрезать их. Режь несколько сразу ради комбо! Не задень бомбу и не упусти три фрукта.",en:"Swipe across fruit to slice it. Cut several at once for combos! Don't touch the bombs and don't miss three fruits."},
  buttons:[{label:{ru:"Замедление",en:"Slow-mo"},ad:true,use:function(){slow=6;}}],
  reset:function(){items=[];halves=[];splats=[];trail=[];swipe=null;t=0;spawn=1;lives=3;slow=0;combo=0;comboT=0;comboTxt="";flash=0;lv=0;inv=0;},

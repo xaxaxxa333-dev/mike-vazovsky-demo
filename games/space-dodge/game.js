@@ -1,7 +1,7 @@
 (function(){
 var W=400,H=700,s,mets,stars,t,spawn,sspawn,shield,lx,ly,kx,ky,bg;
 E.game({id:"space-dodge",w:W,h:H,coinDiv:3,
- title:{ru:"Космический уклон",en:"Space Dodge"},
+ title:{ru:"Космический уклон",en:"Cosmic Swerve"},
  desc:{ru:"Веди кораблик пальцем, собирай звёзды и уворачивайся от метеоритов. Один удар — и полёт окончен!",en:"Drag your ship, collect stars and dodge the meteors. One hit and the flight is over!"},
  buttons:[{label:{ru:"Щит",en:"Shield"},ad:true,use:function(){shield=8;}}],
  init:function(){bg=[];for(var i=0;i<50;i++)bg.push({x:Math.random()*W,y:Math.random()*H,z:E.rnd(.3,1)});},

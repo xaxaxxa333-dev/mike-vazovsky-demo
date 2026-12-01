@@ -15,7 +15,7 @@ function segDist(s,x,y){
 function nearest(){var best=null,bd=1e9;for(var i=0;i<segs.length;i++){var r=segDist(segs[i],b.x,b.y);if(r.d<bd){bd=r.d;best={s:segs[i],k:r.k,d:r.d};}}return best;}
 function spd(){return Math.min(330,150+E.score*2.2)*(slowT>0?.6:1);}
 E.game({id:"zigzag",w:W,h:H,coinDiv:5,
- title:{ru:"Зигзаг",en:"ZigZag"},
+ title:{ru:"Шарик на изломе",en:"Edge Roller"},
  desc:{ru:"Шарик катится по извилистой дорожке. Тапай, чтобы сменить направление, и не упади с края! Собирай кристаллы.",en:"The ball rolls along a winding path. Tap to change direction and don't fall off! Collect gems."},
  buttons:[{label:{ru:"Медленнее",en:"Slower"},ad:true,use:function(){slowT=8;}}],
  reset:function(){segs=[];gems=[];lx=W/2;ly=560;ld=1;t=0;slowT=0;started=false;

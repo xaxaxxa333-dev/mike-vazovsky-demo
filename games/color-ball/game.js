@@ -3,7 +3,7 @@ var W=400,H=700,b,obs,cam,inv,started,t,nextY,lastSafe;
 var C=["#ff4d8d","#ffd23f","#3bceac","#7b6cff"];
 var GAP=420,R=88,TH=18;
 E.game({id:"color-ball",w:W,h:H,coinDiv:2,
- title:{ru:"Цветной шар",en:"Color Ball"},
+ title:{ru:"Шар сквозь цвета",en:"Through the Colors"},
  desc:{ru:"Тапай, чтобы шарик подпрыгивал. Проходить можно только через свой цвет! Звёздочка меняет цвет шарика.",en:"Tap to bounce the ball up. Pass only through your own color! Stars change the ball's color."},
  buttons:[{label:{ru:"Неуязвимость",en:"Invincible"},ad:true,use:function(){inv=5;}}],
  reset:function(){b={y:H-140,vy:0,r:13,c:0};obs=[];cam=0;inv=0;started=false;t=0;nextY=H-140-330;lastSafe=H-140;gen();},

@@ -61,7 +61,7 @@ function trySwap(a,b){
  sel=null;swap={a:a,b:b,back:false};phase="swap";timer=.15;E.beep(420,.05,"triangle",.1);return true;
 }
 E.game({id:"match3",w:W,h:H,coinDiv:50,
- title:{ru:"Три в ряд: конфеты",en:"Candy Match"},
+ title:{ru:"Карамельные ряды",en:"Caramel Rows"},
  desc:{ru:"Меняй соседние конфеты местами (свайпом или двумя тапами), собирай по 3 и больше в ряд. Неудачный обмен тоже тратит ход. Набери нужные очки, пока не кончились ходы!",en:"Swap neighboring candies (swipe or tap two), line up 3 or more. A failed swap also costs a move. Reach the target score before you run out of moves!"},
  buttons:[{label:{ru:"Перемешать",en:"Shuffle"},ad:true,use:function(){queue="shuffle";}},
   {label:{ru:"Бомба",en:"Bomb"},cost:30,use:function(){queue="bomb";}}],

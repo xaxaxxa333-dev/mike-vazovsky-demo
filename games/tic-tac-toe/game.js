@@ -80,7 +80,7 @@ function drawO(x,y,r,a){var cx=E.cx;cx.save();cx.translate(x,y);cx.scale(a,a);
  cx.strokeStyle="#3a86ff";cx.beginPath();cx.arc(0,0,r,0,6.2832);cx.stroke();
  cx.strokeStyle="rgba(255,255,255,.5)";cx.lineWidth=r*.1;cx.beginPath();cx.arc(0,0,r,3.6,4.4);cx.stroke();cx.restore();}
 E.game({id:"tic-tac-toe",w:W,h:H,coinDiv:1,
- title:{ru:"Крестики-нолики",en:"Tic-Tac-Toe"},
+ title:{ru:"Крестики-нолики: Дуэль умов",en:"Tic-Tac-Toe: Mind Duel"},
  desc:{ru:"Обыграй хитрого робота! Сначала поле 3×3, потом 5×5 и 7×7 — там нужно собрать 4 в ряд. Ничья — переигровка, поражение — конец игры.",en:"Beat the clever robot! Start on 3×3, then 5×5 and 7×7 where you need 4 in a row. A draw is replayed, a loss ends the game."},
  scoreLabel:{ru:"Победы",en:"Wins"},
  buttons:[{label:{ru:"Подсказка",en:"Hint"},ad:true,use:function(){

@@ -2,7 +2,7 @@
 var W=400,H=700,CO=20,RO=26,CS=20,OY=80,s,dir,q,acc,food,grow,slow,grace,eaten,t;
 var D={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};
 E.game({id:"snake",w:W,h:H,coinDiv:3,
- title:{ru:"Змейка-обжорка",en:"Hungry Snake"},
+ title:{ru:"Ненасытный Ужик",en:"Hungry Wiggle"},
  desc:{ru:"Смахивай или нажимай стрелки, чтобы поворачивать. Тапни сбоку от головы — змейка повернёт туда. Ешь фрукты и расти, но не врезайся в стены и в свой хвост!",en:"Swipe or use arrow keys to turn. Tap beside the head to turn that way. Eat fruit and grow, but don't hit the walls or your own tail!"},
  buttons:[{label:{ru:"Замедлить",en:"Slow-mo"},ad:true,use:function(){slow=8;}}],
  init:function(){E.G.reset();},
