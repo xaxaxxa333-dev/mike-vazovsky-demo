@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Произошло по делу — сайты для малого бизнеса Екатеринбурга</title>
+<meta name="description" content="Студия «Произошло по делу»: одностраничные сайты для малого бизнеса Екатеринбурга от 8 000 ₽. Сначала бесплатное демо, потом правки и запуск за 1–3 дня.">
+<meta property="og:title" content="Произошло по делу — сайты для малого бизнеса">
+<meta property="og:description" content="Одностраничные сайты от 8 000 ₽. Сначала демо, потом решаете.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#0f1115; --card:#181b22; --line:#2a2f3a; --text:#eef0f4; --muted:#a3aab8;
+  --accent:#ffcc33; --accent-ink:#1a1400; --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(15,17,21,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-weight:800;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.links{display:flex;gap:20px;font-size:15px}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-main{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.btn-sm{padding:8px 14px;font-size:14px}
+section{padding:72px 0}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px}
+h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.02em;margin:0 0 12px}
+h3{margin:0 0 6px;font-size:19px}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:640px;margin:0 0 28px}
+.sub{color:var(--muted);margin:0 0 32px;max-width:640px}
+.hero{padding:88px 0 64px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.tag{display:inline-block;font-size:13px;color:var(--accent);border:1px solid rgba(255,204,51,.35);padding:4px 12px;border-radius:999px;margin-bottom:18px}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card p{margin:0;color:var(--muted)}
+.ico{font-size:26px;margin-bottom:10px}
+/* портфолио */
+.works{grid-template-columns:repeat(4,1fr)}
+.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
+.work:hover{border-color:var(--accent);transform:translateY(-2px)}
+.shot{position:relative;aspect-ratio:3/4;overflow:hidden;background:#fff}
+.shot iframe{position:absolute;top:0;left:0;width:400%;height:400%;transform:scale(.25);transform-origin:0 0;border:0;pointer-events:none}
+.shot::after{content:"";position:absolute;inset:0}
+.work .meta{padding:14px 16px 16px}
+.work .niche{font-size:13px;color:var(--accent)}
+.work .name{font-weight:700;margin:2px 0 4px}
+.work .go{font-size:14px;color:var(--muted)}
+.note{font-size:14px;color:var(--muted);margin-top:18px}
+/* цены */
+.price{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+.price .big{font-size:clamp(40px,7vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1;margin:8px 0 6px}
+.price ul{margin:0;padding:0;list-style:none}
+.price li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--line)}
+.price li:last-child{border-bottom:0}
+.price li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.extra li::before{content:"+"}
+/* шаги */
+.steps{counter-reset:s}
+.step{position:relative;padding-top:56px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:20px;left:22px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;display:grid;place-items:center;font-size:15px}
+/* контакт */
+.cta{background:linear-gradient(135deg,#1d2130,#181b22);border:1px solid var(--line);border-radius:24px;padding:44px 28px;text-align:center}
+.cta p{color:var(--muted);max-width:560px;margin:0 auto 24px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer a{color:var(--muted)}
+.tg-float{display:none}
+@media (max-width:960px){
+  .works,.g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:1fr}
+  .price{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  nav.links{display:none}
+  section{padding:52px 0}
+  .hero{padding:56px 0 40px}
+  .works{grid-template-columns:1fr 1fr;gap:12px}
+  .g4{grid-template-columns:1fr}
+  .work .meta{padding:10px 12px 12px}
+  .work .name{font-size:15px}
+  .work .go{display:none}
+  .hero .actions .btn{flex:1 1 100%}
+  .tg-float{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+  footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+
+<!--
+  =====================================================================
+  КОНТАКТ: замени YOUR_TELEGRAM на свой ник в Telegram (без @)
+  во всех местах ниже — их 5 штук, ищи по слову YOUR_TELEGRAM.
+  =====================================================================
+-->
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Произошло <span>по делу</span></a>
+    <nav class="links">
+      <a href="#works">Работы</a>
+      <a href="#price">Цены</a>
+      <a href="#how">Как работаем</a>
+    </nav>
+    <a class="btn btn-main btn-sm" href="https://t.me/YOUR_TELEGRAM" target="_blank" rel="noopener">Написать</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="tag">Сайты для малого бизнеса · Екатеринбург</div>
+      <h1>Сайт для вашего дела —<br>за 1–3 дня, от 8 000 ₽</h1>
+      <p class="lead">Делаем понятные одностраничные сайты для салонов, кафе, мастерских и студий. Сначала показываем готовое демо с вашими услугами и ценами — вы смотрите и решаете.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="https://t.me/YOUR_TELEGRAM" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn btn-ghost" href="#works">Посмотреть работы</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="what" style="padding-top:24px">
+    <div class="wrap">
+      <h2>Что делаем</h2>
+      <p class="sub">Одна страница, на которой клиент за минуту понимает, что вы делаете, сколько это стоит и как записаться.</p>
+      <div class="grid g3">
+        <div class="card"><div class="ico">📱</div><h3>Удобно с телефона</h3><p>Большинство клиентов заходит со смартфона — сайт сразу собран под маленький экран.</p></div>
+        <div class="card"><div class="ico">💬</div><h3>Запись в один клик</h3><p>Кнопки «Позвонить», «Написать в WhatsApp / Telegram», адрес и карта — всё на виду.</p></div>
+        <div class="card"><div class="ico">🧾</div><h3>Услуги и цены</h3><p>Ваш прайс, часы работы и адрес — по-человечески, без лишней воды.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <h2>Работы</h2>
+      <p class="sub">Демо-сайты, которые мы собрали для бизнесов Екатеринбурга. Нажмите на карточку — откроется живой сайт.</p>
+      <div class="grid works">
+        <a class="work" href="../barber-nikifor/" target="_blank" rel="noopener">
+          <div class="shot"><iframe src="../barber-nikifor/" loading="lazy" tabindex="-1" aria-hidden="true" title="Превью: Никифор"></iframe></div>
+          <div class="meta"><div class="niche">Барбершоп</div><div class="name">Никифор</div><div class="go">Открыть сайт →</div></div>
+        </a>
+        <a class="work" href="../tardis-coffee/" target="_blank" rel="noopener">
+          <div class="shot"><iframe src="../tardis-coffee/" loading="lazy" tabindex="-1" aria-hidden="true" title="Превью: Тардис"></iframe></div>
+          <div class="meta"><div class="niche">Кофейня</div><div class="name">Тардис</div><div class="go">Открыть сайт →</div></div>
+        </a>
+        <a class="work" href="../grani-flowers/" target="_blank" rel="noopener">
+          <div class="shot"><iframe src="../grani-flowers/" loading="lazy" tabindex="-1" aria-hidden="true" title="Превью: Грани"></iframe></div>
+          <div class="meta"><div class="niche">Цветы</div><div class="name">Грани</div><div class="go">Открыть сайт →</div></div>
+        </a>
+        <a class="work" href="../avtoservis-mir/" target="_blank" rel="noopener">
+          <div class="shot"><iframe src="../avtoservis-mir/" loading="lazy" tabindex="-1" aria-hidden="true" title="Превью: Мир"></iframe></div>
+          <div class="meta"><div class="niche">Автосервис</div><div class="name">Мир</div><div class="go">Открыть сайт →</div></div>
+        </a>
+        <a class="work" href="../tattoo-pink-ink/" target="_blank" rel="noopener">
+          <div class="shot"><iframe src="../tattoo-pink-ink/" loading="lazy" tabindex="-1" aria-hidden="true" title="Превью: Пинк инк"></iframe></div>
+          <div class="meta"><div class="niche">Тату-салон</div><div class="name">Пинк инк</div><div class="go">Открыть сайт →</div></div>
+        </a>
+        <a class="work" href="../mamin-tort-cakes/" target="_blank" rel="noopener">
+          <div class="shot"><iframe src="../mamin-tort-cakes/" loading="lazy" tabindex="-1" aria-hidden="true" title="Превью: Мамин торт"></iframe></div>
+          <div class="meta"><div class="niche">Торты на заказ</div><div class="name">Мамин торт</div><div class="go">Открыть сайт →</div></div>
+        </a>
+        <a class="work" href="../photo-studio205/" target="_blank" rel="noopener">
+          <div class="shot"><iframe src="../photo-studio205/" loading="lazy" tabindex="-1" aria-hidden="true" title="Превью: Студия 205"></iframe></div>
+          <div class="meta"><div class="niche">Фотостудия</div><div class="name">Студия 205</div><div class="go">Открыть сайт →</div></div>
+        </a>
+        <a class="work" href="../gibko-stretch/" target="_blank" rel="noopener">
+          <div class="shot"><iframe src="../gibko-stretch/" loading="lazy" tabindex="-1" aria-hidden="true" title="Превью: Gibko"></iframe></div>
+          <div class="meta"><div class="niche">Фитнес-студия</div><div class="name">Gibko</div><div class="go">Открыть сайт →</div></div>
+        </a>
+      </div>
+      <p class="note">Это демо-версии: мы собираем их заранее по открытым данным, чтобы владелец сразу увидел, как может выглядеть его сайт.</p>
+    </div>
+  </section>
+
+  <section id="price">
+    <div class="wrap">
+      <h2>Цены</h2>
+      <p class="sub">Цена фиксируется до начала работы.</p>
+      <div class="price">
+        <div class="card">
+          <div class="niche" style="color:var(--accent);font-size:14px">Одностраничный сайт</div>
+          <div class="big">от 8 000 ₽</div>
+          <p style="margin-bottom:18px">Итоговая цена зависит от объёма — назовём её до начала работы.</p>
+          <ul>
+            <li>Демо-версия до оплаты</li>
+            <li>Адаптив под телефон и компьютер</li>
+            <li>Услуги, цены, часы работы, адрес и карта</li>
+            <li>Кнопки звонка и мессенджеров</li>
+            <li>Правки по вашим замечаниям</li>
+            <li>Публикация сайта в интернете</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Что нужно от вас</h3>
+          <p style="margin-bottom:12px">Немного информации — остальное сделаем сами:</p>
+          <ul class="extra">
+            <li>Название и адрес</li>
+            <li>Список услуг и цен</li>
+            <li>Телефон и мессенджеры для записи</li>
+            <li>Фото, если есть</li>
+          </ul>
+          <div style="margin-top:22px"><a class="btn btn-main" href="https://t.me/YOUR_TELEGRAM" target="_blank" rel="noopener">Узнать цену для себя</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>Как работаем</h2>
+      <p class="sub">От первого сообщения до готового сайта — 1–3 дня.</p>
+      <div class="grid g4 steps">
+        <div class="card step"><h3>Демо</h3><p>Собираем черновик сайта с вашими услугами и ценами и присылаем ссылку.</p></div>
+        <div class="card step"><h3>Правки</h3><p>Говорите, что поменять: тексты, фото, цвета, порядок блоков.</p></div>
+        <div class="card step"><h3>Запуск</h3><p>Публикуем сайт, даём ссылку для визитки, 2ГИС и соцсетей.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Хотите посмотреть свой сайт?</h2>
+        <p>Напишите название и адрес вашего бизнеса — соберём демо-версию, чтобы вы увидели, как будет выглядеть сайт.</p>
+        <a class="btn btn-main" href="https://t.me/YOUR_TELEGRAM" target="_blank" rel="noopener">Написать в Telegram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© Произошло по делу, Екатеринбург</div>
+    <div><a href="#works">Работы</a> · <a href="#price">Цены</a> · <a href="#how">Как работаем</a></div>
+  </div>
+</footer>
+
+<a class="btn btn-main tg-float" href="https://t.me/YOUR_TELEGRAM" target="_blank" rel="noopener">Написать в Telegram</a>
+
+</body>
+</html>
