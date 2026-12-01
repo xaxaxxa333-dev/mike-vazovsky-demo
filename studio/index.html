@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Произошло по делу — сайты для малого бизнеса Екатеринбурга</title>
-<meta name="description" content="Студия «Произошло по делу»: одностраничные сайты для малого бизнеса Екатеринбурга от 8 000 ₽. Сначала бесплатное демо, потом правки и запуск за 1–3 дня.">
-<meta property="og:title" content="Произошло по делу — сайты для малого бизнеса">
-<meta property="og:description" content="Одностраничные сайты от 8 000 ₽. Сначала демо, потом решаете.">
+<title>Произошло по делу — сайты и Telegram-боты для бизнеса</title>
+<meta name="description" content="Студия «Произошло по делу»: сайты и Telegram-боты для бизнеса. Сайт от 8 000 ₽, бот от 10 000 ₽. Бесплатное демо за 1–2 дня до оплаты.">
+<meta property="og:title" content="Произошло по делу — сайты и Telegram-боты для бизнеса">
+<meta property="og:description" content="Сайт от 8 000 ₽, бот от 10 000 ₽. Сначала бесплатное демо, потом решаете.">
 <meta property="og:type" content="website">
 <style>
 :root{
@@ -41,7 +41,12 @@ h3{margin:0 0 6px;font-size:19px}
 .tag{display:inline-block;font-size:13px;color:var(--accent);border:1px solid rgba(255,204,51,.35);padding:4px 12px;border-radius:999px;margin-bottom:18px}
 .grid{display:grid;gap:16px}
 .g3{grid-template-columns:repeat(3,1fr)}
-.g4{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.plans .big{font-size:clamp(30px,3.4vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1;margin:8px 0 14px}
+.plan{margin:0;padding:0;list-style:none}
+.plan li{padding:8px 0 8px 26px;position:relative;border-bottom:1px solid var(--line);font-size:15px}
+.plan li:last-child{border-bottom:0}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
 .card p{margin:0;color:var(--muted)}
 .ico{font-size:26px;margin-bottom:10px}
@@ -114,9 +119,9 @@ footer a{color:var(--muted)}
 <main>
   <section class="hero">
     <div class="wrap">
-      <div class="tag">Сайты для малого бизнеса · Екатеринбург</div>
-      <h1>Сайт для вашего дела —<br>за 1–3 дня, от 8 000 ₽</h1>
-      <p class="lead">Делаем понятные одностраничные сайты для салонов, кафе, мастерских и студий. Сначала показываем готовое демо с вашими услугами и ценами — вы смотрите и решаете.</p>
+      <div class="tag">Сайты и Telegram-боты для бизнеса · Екатеринбург</div>
+      <h1>Сайт или Telegram-бот<br>для вашего дела — от 8 000 ₽</h1>
+      <p class="lead">Делаем сайты-визитки с записью через WhatsApp и Telegram и ботов, которые работают вместо администратора. Демо за 1–2 дня бесплатно и до оплаты: не понравилось — ничего не должны.</p>
       <div class="actions">
         <a class="btn btn-main" href="https://t.me/jskskalapo" target="_blank" rel="noopener">Написать в Telegram</a>
         <a class="btn btn-ghost" href="#works">Посмотреть работы</a>
@@ -181,45 +186,66 @@ footer a{color:var(--muted)}
   <section id="price">
     <div class="wrap">
       <h2>Цены</h2>
-      <p class="sub">Цена фиксируется до начала работы.</p>
-      <div class="price">
+      <p class="sub">Цена фиксируется до начала работы. Первым двум клиентам — скидка 30% за отзыв.</p>
+      <div class="grid g4 plans">
         <div class="card">
-          <div class="niche" style="color:var(--accent);font-size:14px">Одностраничный сайт</div>
+          <div class="niche" style="color:var(--accent);font-size:14px">Сайт-визитка</div>
           <div class="big">от 8 000 ₽</div>
-          <p style="margin-bottom:18px">Итоговая цена зависит от объёма — назовём её до начала работы.</p>
-          <ul>
-            <li>Демо-версия до оплаты</li>
-            <li>Адаптив под телефон и компьютер</li>
-            <li>Услуги, цены, часы работы, адрес и карта</li>
-            <li>Кнопки звонка и мессенджеров</li>
-            <li>Правки по вашим замечаниям</li>
-            <li>Публикация сайта в интернете</li>
+          <ul class="plan">
+            <li>Запись через WhatsApp / Telegram</li>
+            <li>Услуги, цены, адрес, карта</li>
+            <li>Удобно с телефона</li>
+            <li>Домен оформляется на вас</li>
+            <li>Готово за 3–5 дней</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Что нужно от вас</h3>
-          <p style="margin-bottom:12px">Немного информации — остальное сделаем сами:</p>
-          <ul class="extra">
-            <li>Название и адрес</li>
-            <li>Список услуг и цен</li>
-            <li>Телефон и мессенджеры для записи</li>
-            <li>Фото, если есть</li>
+          <div class="niche" style="color:var(--accent);font-size:14px">Простой бот</div>
+          <div class="big">10 000 ₽</div>
+          <ul class="plan">
+            <li>Записывает на свободное время</li>
+            <li>Отвечает на частые вопросы: цены, адрес, график</li>
+            <li>Сразу присылает заявку вам в личку</li>
+            <li>Напоминает клиенту о записи за день</li>
           </ul>
-          <div style="margin-top:22px"><a class="btn btn-main" href="https://t.me/jskskalapo" target="_blank" rel="noopener">Узнать цену для себя</a></div>
         </div>
+        <div class="card">
+          <div class="niche" style="color:var(--accent);font-size:14px">Бот с оплатой</div>
+          <div class="big">25 000 ₽</div>
+          <ul class="plan">
+            <li>Принимает оплату прямо в Telegram</li>
+            <li>Подписка на закрытый канал: оплатил — добавил, не продлил — удалил</li>
+            <li>Продажа гайдов, консультаций, курсов</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="niche" style="color:var(--accent);font-size:14px">Поддержка</div>
+          <div class="big">2 000 ₽<span style="font-size:.4em;font-weight:700">/мес</span></div>
+          <ul class="plan">
+            <li>Меняем цены, акции и фото по вашей просьбе</li>
+            <li>Следим, чтобы сайт и бот работали</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Что нужно от вас</h3>
+        <p style="margin-bottom:18px">Напишите, чем занимаетесь, и пришлите ссылку на 2ГИС, Авито или соцсети — остальное соберём сами.</p>
+        <a class="btn btn-main" href="https://t.me/jskskalapo" target="_blank" rel="noopener">Узнать цену для себя</a>
       </div>
     </div>
   </section>
 
   <section id="how">
     <div class="wrap">
-      <h2>Как работаем</h2>
-      <p class="sub">От первого сообщения до готового сайта — 1–3 дня.</p>
+      <h2>Как работаем — 4 шага</h2>
+      <p class="sub">Вы видите результат до того, как платите, а мы работаем с теми, кто настроен серьёзно.</p>
       <div class="grid g4 steps">
-        <div class="card step"><h3>Демо</h3><p>Собираем черновик сайта с вашими услугами и ценами и присылаем ссылку.</p></div>
-        <div class="card step"><h3>Правки</h3><p>Говорите, что поменять: тексты, фото, цвета, порядок блоков.</p></div>
-        <div class="card step"><h3>Запуск</h3><p>Публикуем сайт, даём ссылку для визитки, 2ГИС и соцсетей.</p></div>
+        <div class="card step"><h3>Пишете нам</h3><p>Рассказываете, чем занимаетесь, и кидаете ссылку на 2ГИС, Авито или соцсети.</p></div>
+        <div class="card step"><h3>Бесплатное демо</h3><p>За 1–2 дня собираем демо: ваш прайс, фото, контакты, запись. Без обязательств.</p></div>
+        <div class="card step"><h3>Предоплата 30%</h3><p>Нравится — делаем полную версию и показываем её на тестовой ссылке: проверяете, что всё работает.</p></div>
+        <div class="card step"><h3>Запуск</h3><p>Оплачиваете оставшиеся 70% — подключаем ваш домен и запускаем за 1–3 дня. Сайт полностью ваш.</p></div>
       </div>
+      <p class="note">С ботами так же: до полной оплаты бот работает с нашего сервера, после — переносим его к вам или берём на поддержку.</p>
     </div>
   </section>
 
@@ -227,7 +253,7 @@ footer a{color:var(--muted)}
     <div class="wrap">
       <div class="cta">
         <h2>Хотите посмотреть свой сайт?</h2>
-        <p>Напишите название и адрес вашего бизнеса — соберём демо-версию, чтобы вы увидели, как будет выглядеть сайт.</p>
+        <p>Напишите, чем занимаетесь, — расскажем, какой сайт или бот нужен именно вам, и бесплатно соберём демо.</p>
         <div class="actions" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
           <a class="btn btn-main" href="https://t.me/jskskalapo" target="_blank" rel="noopener">Написать @jskskalapo</a>
           <a class="btn btn-ghost" href="https://t.me/Sunderm1n11" target="_blank" rel="noopener">Написать @Sunderm1n11</a>
